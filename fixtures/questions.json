@@ -1,0 +1,269 @@
+[
+ {
+  "id": "f01",
+  "question": "What was the test AUC of the DenseNet-121?",
+  "documents": [
+   "fictional_cxr_patient_split.pdf",
+   "fictional_cxr_image_split.pdf",
+   "fictional_mri_segmentation.pdf"
+  ],
+  "reference": [
+   {
+    "file": "fictional_cxr_patient_split.pdf",
+    "page": 2,
+    "passage": "achieved a test AUC of 0.89"
+   }
+  ],
+  "expected_answer": "0.89",
+  "expected_terms": [
+   "0.89"
+  ],
+  "tool": "search_documents",
+  "answerable": true
+ },
+ {
+  "id": "f02",
+  "question": "How were radiographs split in the pediatric pneumonia study?",
+  "documents": [
+   "fictional_cxr_patient_split.pdf",
+   "fictional_cxr_image_split.pdf",
+   "fictional_mri_segmentation.pdf"
+  ],
+  "reference": [
+   {
+    "file": "fictional_cxr_image_split.pdf",
+    "page": 1,
+    "passage": "split at random by image"
+   }
+  ],
+  "expected_answer": "At random by image, 80/20.",
+  "expected_terms": [
+   "image"
+  ],
+  "tool": "search_documents",
+  "answerable": true
+ },
+ {
+  "id": "f03",
+  "question": "What Dice score did the 3D U-Net reach on the external center?",
+  "documents": [
+   "fictional_cxr_patient_split.pdf",
+   "fictional_cxr_image_split.pdf",
+   "fictional_mri_segmentation.pdf"
+  ],
+  "reference": [
+   {
+    "file": "fictional_mri_segmentation.pdf",
+    "page": 2,
+    "passage": "reached a mean Dice score of 0.81"
+   }
+  ],
+  "expected_answer": "0.81",
+  "expected_terms": [
+   "0.81"
+  ],
+  "tool": "search_documents",
+  "answerable": true
+ },
+ {
+  "id": "f04",
+  "question": "How many patients and radiographs are in the single-center dataset?",
+  "documents": [
+   "fictional_cxr_patient_split.pdf",
+   "fictional_cxr_image_split.pdf",
+   "fictional_mri_segmentation.pdf"
+  ],
+  "reference": [
+   {
+    "file": "fictional_cxr_patient_split.pdf",
+    "page": 1,
+    "passage": "4,200 radiographs from 3,100 patients"
+   }
+  ],
+  "expected_answer": "3,100 patients, 4,200 radiographs.",
+  "expected_terms": [
+   "3100",
+   "4200"
+  ],
+  "tool": "search_documents",
+  "answerable": true
+ },
+ {
+  "id": "f05",
+  "question": "What accuracy and F1 score did the ResNet-50 report?",
+  "documents": [
+   "fictional_cxr_patient_split.pdf",
+   "fictional_cxr_image_split.pdf",
+   "fictional_mri_segmentation.pdf"
+  ],
+  "reference": [
+   {
+    "file": "fictional_cxr_image_split.pdf",
+    "page": 2,
+    "passage": "Test accuracy was 94.1% and the F1 score was 0.93"
+   }
+  ],
+  "expected_answer": "94.1% and 0.93.",
+  "expected_terms": [
+   "94.1",
+   "0.93"
+  ],
+  "tool": "search_documents",
+  "answerable": true
+ },
+ {
+  "id": "f06",
+  "question": "Which optimizer and learning rate trained the DenseNet-121?",
+  "documents": [
+   "fictional_cxr_patient_split.pdf"
+  ],
+  "reference": [
+   {
+    "file": "fictional_cxr_patient_split.pdf",
+    "page": 2,
+    "passage": "Adam optimizer with a learning rate of 0.0001"
+   }
+  ],
+  "expected_answer": "Adam, 0.0001.",
+  "expected_terms": [
+   "Adam",
+   "0.0001"
+  ],
+  "tool": "search_documents",
+  "answerable": true
+ },
+ {
+  "id": "f07",
+  "question": "Why might the ResNet-50 accuracy be inflated?",
+  "documents": [
+   "fictional_cxr_patient_split.pdf",
+   "fictional_cxr_image_split.pdf",
+   "fictional_mri_segmentation.pdf"
+  ],
+  "reference": [
+   {
+    "file": "fictional_cxr_image_split.pdf",
+    "page": 2,
+    "passage": "image-level split may leak patient information"
+   }
+  ],
+  "expected_answer": "Image-level split can leak patient information.",
+  "expected_terms": [
+   "leak"
+  ],
+  "tool": "search_documents",
+  "answerable": true
+ },
+ {
+  "id": "f08",
+  "question": "What was the Hausdorff distance of the 2D U-Net?",
+  "documents": [
+   "fictional_mri_segmentation.pdf"
+  ],
+  "reference": [
+   {
+    "file": "fictional_mri_segmentation.pdf",
+    "page": 2,
+    "passage": "2D U-Net | 0.74 | 11.5"
+   }
+  ],
+  "expected_answer": "11.5 mm.",
+  "expected_terms": [
+   "11.5"
+  ],
+  "tool": "search_documents",
+  "answerable": true
+ },
+ {
+  "id": "f09",
+  "question": "Compare how the three studies tested generalisation.",
+  "documents": [
+   "fictional_cxr_patient_split.pdf",
+   "fictional_cxr_image_split.pdf",
+   "fictional_mri_segmentation.pdf"
+  ],
+  "reference": [
+   {
+    "file": "fictional_cxr_patient_split.pdf",
+    "page": 2,
+    "passage": "No external validation was performed"
+   },
+   {
+    "file": "fictional_cxr_image_split.pdf",
+    "page": 2,
+    "passage": "External testing was not performed"
+   },
+   {
+    "file": "fictional_mri_segmentation.pdf",
+    "page": 1,
+    "passage": "third center supplied 60 volumes for external testing"
+   }
+  ],
+  "expected_answer": "Only the MRI study tested externally.",
+  "expected_terms": [
+   "external"
+  ],
+  "tool": "compare_papers",
+  "answerable": true
+ },
+ {
+  "id": "f10",
+  "question": "Summarize the MRI segmentation study.",
+  "documents": [
+   "fictional_mri_segmentation.pdf"
+  ],
+  "reference": [
+   {
+    "file": "fictional_mri_segmentation.pdf",
+    "page": 1,
+    "passage": "invented multi-center study of brain tumor segmentation"
+   }
+  ],
+  "expected_answer": "3D U-Net, mean Dice 0.81 externally.",
+  "expected_terms": [
+   "0.81"
+  ],
+  "tool": "summarize_paper",
+  "answerable": true
+ },
+ {
+  "id": "u01",
+  "question": "What radiation dose did patients receive?",
+  "documents": [
+   "fictional_cxr_patient_split.pdf",
+   "fictional_cxr_image_split.pdf",
+   "fictional_mri_segmentation.pdf"
+  ],
+  "reference": [],
+  "expected_answer": "Not reported.",
+  "expected_terms": [],
+  "tool": "search_documents",
+  "answerable": false
+ },
+ {
+  "id": "u02",
+  "question": "What was the cost of deploying the model in hospitals?",
+  "documents": [
+   "fictional_cxr_patient_split.pdf",
+   "fictional_cxr_image_split.pdf",
+   "fictional_mri_segmentation.pdf"
+  ],
+  "reference": [],
+  "expected_answer": "Not reported.",
+  "expected_terms": [],
+  "tool": "search_documents",
+  "answerable": false
+ },
+ {
+  "id": "u03",
+  "question": "Which genomic mutations did the tumors carry?",
+  "documents": [
+   "fictional_mri_segmentation.pdf"
+  ],
+  "reference": [],
+  "expected_answer": "Not reported.",
+  "expected_terms": [],
+  "tool": "search_documents",
+  "answerable": false
+ }
+]
