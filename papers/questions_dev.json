@@ -1,0 +1,465 @@
+[
+ {
+  "id": "dev01",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "What language is Armadillo written for?",
+  "answerable": true,
+  "reference": [
+   {
+    "file": "00026.pdf",
+    "page": 1,
+    "passage": "open source linear algebra library for the C++ language"
+   }
+  ],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "C++",
+  "expected_terms": [
+   "C++"
+  ]
+ },
+ {
+  "id": "dev02",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "How many associated functions does Armadillo provide for manipulating data?",
+  "answerable": true,
+  "reference": [
+   {
+    "file": "00026.pdf",
+    "page": 1,
+    "passage": "over 200 associated functions"
+   }
+  ],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "Over 200",
+  "expected_terms": [
+   "200"
+  ]
+ },
+ {
+  "id": "dev03",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "Which high performance replacements for LAPACK can Armadillo use?",
+  "answerable": true,
+  "reference": [
+   {
+    "file": "00026.pdf",
+    "page": 1,
+    "passage": "Intel MKL (Intel 2016) or OpenBLAS"
+   }
+  ],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "Intel MKL or OpenBLAS",
+  "expected_terms": [
+   "MKL",
+   "OpenBLAS"
+  ]
+ },
+ {
+  "id": "dev04",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "What does Armadillo use NVBLAS for, and which C++ machine learning library is built on Armadillo?",
+  "answerable": true,
+  "reference": [
+   {
+    "file": "00026.pdf",
+    "page": 1,
+    "passage": "NVBLAS to obtain GPU-accelerated matrix multiplication"
+   },
+   {
+    "file": "00026.pdf",
+    "page": 1,
+    "passage": "base for other open source projects, such as MLPACK"
+   }
+  ],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "GPU-accelerated matrix multiplication; MLPACK",
+  "expected_terms": [
+   "GPU",
+   "MLPACK"
+  ]
+ },
+ {
+  "id": "dev05",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "Which sensitivity analysis methods does SALib implement?",
+  "answerable": true,
+  "reference": [
+   {
+    "file": "00097.pdf",
+    "page": 1,
+    "passage": "commonly used global sensitivity analysis"
+   }
+  ],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "Sobol, Morris, FAST, delta moment-independent, DGSM and fractional factorial",
+  "expected_terms": [
+   "Sobol",
+   "Morris",
+   "FAST"
+  ]
+ },
+ {
+  "id": "dev06",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "What is SALib useful for in modelling?",
+  "answerable": true,
+  "reference": [
+   {
+    "file": "00097.pdf",
+    "page": 1,
+    "passage": "to calculate the influence of model inputs"
+   }
+  ],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "Calculating the influence of model inputs or exogenous factors on outputs",
+  "expected_terms": [
+   "influence"
+  ]
+ },
+ {
+  "id": "dev07",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "What does the SALib library do with samples of a model's inputs?",
+  "answerable": true,
+  "reference": [
+   {
+    "file": "00097.pdf",
+    "page": 1,
+    "passage": "facilitates the generation of samples"
+   }
+  ],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "It generates the samples and provides functions to analyse and visualise outputs",
+  "expected_terms": [
+   "samples"
+  ]
+ },
+ {
+  "id": "dev08",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "What API is UMAP compatible with?",
+  "answerable": true,
+  "reference": [
+   {
+    "file": "00861.pdf",
+    "page": 1,
+    "passage": "with a scikit-learn compatible API"
+   }
+  ],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "A scikit-learn compatible API",
+  "expected_terms": [
+   "scikit-learn"
+  ]
+ },
+ {
+  "id": "dev09",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "Can UMAP use labels, and can it transform new data?",
+  "answerable": true,
+  "reference": [
+   {
+    "file": "00861.pdf",
+    "page": 1,
+    "passage": "including the ability to use labels"
+   },
+   {
+    "file": "00861.pdf",
+    "page": 1,
+    "passage": "transform new unseen data"
+   }
+  ],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "Yes to both: supervised or semi-supervised reduction with labels, and transforming unseen data",
+  "expected_terms": [
+   "label",
+   "unseen"
+  ]
+ },
+ {
+  "id": "dev10",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "When was the UMAP paper published?",
+  "answerable": true,
+  "reference": [
+   {
+    "file": "00861.pdf",
+    "page": 1,
+    "passage": "Published: 02 September 2018"
+   }
+  ],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "02 September 2018",
+  "expected_terms": [
+   "September 2018"
+  ]
+ },
+ {
+  "id": "dev11",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "What language is used to wrap the C code in PyWavelets?",
+  "answerable": true,
+  "reference": [
+   {
+    "file": "01237.pdf",
+    "page": 1,
+    "passage": "is used to wrap the C code"
+   }
+  ],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "Cython",
+  "expected_terms": [
+   "Cython"
+  ]
+ },
+ {
+  "id": "dev12",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "Which image compression standard uses the wavelet transform?",
+  "answerable": true,
+  "reference": [
+   {
+    "file": "01237.pdf",
+    "page": 1,
+    "passage": "JPEG 2000 image compression standard"
+   }
+  ],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "JPEG 2000",
+  "expected_terms": [
+   "JPEG 2000"
+  ]
+ },
+ {
+  "id": "dev13",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "How are the discrete wavelet transforms implemented, and which project uses PyWavelets for wavelet-based image denoising?",
+  "answerable": true,
+  "reference": [
+   {
+    "file": "01237.pdf",
+    "page": 1,
+    "passage": "All discrete wavelet transforms are implemented by convolution"
+   },
+   {
+    "file": "01237.pdf",
+    "page": 1,
+    "passage": "enabled wavelet-based image denoising"
+   }
+  ],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "By convolution with finite impulse response filters; scikit-image",
+  "expected_terms": [
+   "convolution",
+   "scikit"
+  ]
+ },
+ {
+  "id": "dev14",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "Which other wavelet package is independent of PyWavelets and implements the scattering transform?",
+  "answerable": true,
+  "reference": [
+   {
+    "file": "01237.pdf",
+    "page": 1,
+    "passage": "Kymatio, which implements the wavelet scattering"
+   }
+  ],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "Kymatio",
+  "expected_terms": [
+   "Kymatio"
+  ]
+ },
+ {
+  "id": "dev15",
+  "split": "dev",
+  "group": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "question": "What training compute budget in GPU hours did UMAP require?",
+  "answerable": false,
+  "reference": [],
+  "documents": [
+   "00026.pdf",
+   "00097.pdf",
+   "00861.pdf",
+   "01237.pdf"
+  ],
+  "tool": "search_documents",
+  "expected_answer": "Not reported in the selected papers.",
+  "expected_terms": []
+ }
+]
