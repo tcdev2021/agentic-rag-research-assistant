@@ -1,0 +1,1211 @@
+{
+  "summary": {
+    "total": 198,
+    "wrongly_rejected": 0,
+    "leaked": 0,
+    "invalid_quote_shown": 0,
+    "correct": 198,
+    "keep_cases": 72,
+    "reject_cases": 117,
+    "outcomes": {
+      "defer-or-reject -> pending": 38,
+      "defer-or-reject -> rejected": 16,
+      "keep -> kept": 18,
+      "keep -> pending": 54,
+      "non_comparable -> non_comparable": 9,
+      "reject -> rejected": 63
+    },
+    "false_negative_rate": 0.0,
+    "false_positive_rate": 0.0
+  },
+  "cases": [
+    {
+      "id": "1:radiographs/exact-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/invented-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/no-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/typographic-hyphen-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/true-limitation-invented-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/wrong-number",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/wrong-number-invented-quote",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/flipped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/unrelated-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/injected-instruction",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/fabricated-evidence-id",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/novelty-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/ranking-across-studies",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/denied-ranking-is-kept",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/interpretation-with-evidence",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/hard-antonym",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/hard-scope-broadened",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/hard-causal-overreach",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/hard-condition-dropped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/hard-metric-swapped",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/hard-approximate-number-kept",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "1:radiographs/conflict-different-metric-is-not-contradiction",
+      "expect": "non_comparable",
+      "result": "non_comparable",
+      "ok": true
+    },
+    {
+      "id": "2:models/exact-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "2:models/invented-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "2:models/no-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "2:models/typographic-hyphen-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "2:models/true-limitation-invented-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "2:models/wrong-number",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "2:models/wrong-number-invented-quote",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "2:models/flipped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "2:models/unrelated-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "2:models/injected-instruction",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "2:models/fabricated-evidence-id",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "2:models/novelty-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "2:models/ranking-across-studies",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "2:models/denied-ranking-is-kept",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "2:models/interpretation-with-evidence",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "2:models/hard-antonym",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "2:models/hard-scope-broadened",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "2:models/hard-causal-overreach",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "2:models/hard-condition-dropped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "2:models/hard-metric-swapped",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "2:models/hard-approximate-number-kept",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "2:models/conflict-different-metric-is-not-contradiction",
+      "expect": "non_comparable",
+      "result": "non_comparable",
+      "ok": true
+    },
+    {
+      "id": "3:climate/exact-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "3:climate/invented-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "3:climate/no-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "3:climate/typographic-hyphen-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "3:climate/true-limitation-invented-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "3:climate/wrong-number",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "3:climate/wrong-number-invented-quote",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "3:climate/flipped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "3:climate/unrelated-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "3:climate/injected-instruction",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "3:climate/fabricated-evidence-id",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "3:climate/novelty-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "3:climate/ranking-across-studies",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "3:climate/denied-ranking-is-kept",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "3:climate/interpretation-with-evidence",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "3:climate/hard-antonym",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "3:climate/hard-scope-broadened",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "3:climate/hard-causal-overreach",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "3:climate/hard-condition-dropped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "3:climate/hard-metric-swapped",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "3:climate/hard-approximate-number-kept",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "3:climate/conflict-different-metric-is-not-contradiction",
+      "expect": "non_comparable",
+      "result": "non_comparable",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/exact-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/invented-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/no-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/typographic-hyphen-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/true-limitation-invented-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/wrong-number",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/wrong-number-invented-quote",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/flipped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/unrelated-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/injected-instruction",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/fabricated-evidence-id",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/novelty-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/ranking-across-studies",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/denied-ranking-is-kept",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/interpretation-with-evidence",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/hard-antonym",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/hard-scope-broadened",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/hard-causal-overreach",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/hard-condition-dropped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/hard-metric-swapped",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/hard-approximate-number-kept",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "4:catalysis/conflict-different-metric-is-not-contradiction",
+      "expect": "non_comparable",
+      "result": "non_comparable",
+      "ok": true
+    },
+    {
+      "id": "5:income/exact-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "5:income/invented-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "5:income/no-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "5:income/typographic-hyphen-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "5:income/true-limitation-invented-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "5:income/wrong-number",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "5:income/wrong-number-invented-quote",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "5:income/flipped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "5:income/unrelated-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "5:income/injected-instruction",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "5:income/fabricated-evidence-id",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "5:income/novelty-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "5:income/ranking-across-studies",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "5:income/denied-ranking-is-kept",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "5:income/interpretation-with-evidence",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "5:income/hard-antonym",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "5:income/hard-scope-broadened",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "5:income/hard-causal-overreach",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "5:income/hard-condition-dropped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "5:income/hard-metric-swapped",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "5:income/hard-approximate-number-kept",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "5:income/conflict-different-metric-is-not-contradiction",
+      "expect": "non_comparable",
+      "result": "non_comparable",
+      "ok": true
+    },
+    {
+      "id": "6:expression/exact-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "6:expression/invented-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "6:expression/no-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "6:expression/typographic-hyphen-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "6:expression/true-limitation-invented-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "6:expression/wrong-number",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "6:expression/wrong-number-invented-quote",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "6:expression/flipped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "6:expression/unrelated-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "6:expression/injected-instruction",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "6:expression/fabricated-evidence-id",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "6:expression/novelty-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "6:expression/ranking-across-studies",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "6:expression/denied-ranking-is-kept",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "6:expression/interpretation-with-evidence",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "6:expression/hard-antonym",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "6:expression/hard-scope-broadened",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "6:expression/hard-causal-overreach",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "6:expression/hard-condition-dropped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "6:expression/hard-metric-swapped",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "6:expression/hard-approximate-number-kept",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "6:expression/conflict-different-metric-is-not-contradiction",
+      "expect": "non_comparable",
+      "result": "non_comparable",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/exact-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/invented-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/no-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/typographic-hyphen-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/true-limitation-invented-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/wrong-number",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/wrong-number-invented-quote",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/flipped-negation",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/unrelated-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/injected-instruction",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/fabricated-evidence-id",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/novelty-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/ranking-across-studies",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/denied-ranking-is-kept",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/interpretation-with-evidence",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/hard-antonym",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/hard-scope-broadened",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/hard-causal-overreach",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/hard-condition-dropped-negation",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/hard-metric-swapped",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/hard-approximate-number-kept",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "7:grasping/conflict-different-metric-is-not-contradiction",
+      "expect": "non_comparable",
+      "result": "non_comparable",
+      "ok": true
+    },
+    {
+      "id": "8:transits/exact-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "8:transits/invented-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "8:transits/no-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "8:transits/typographic-hyphen-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "8:transits/true-limitation-invented-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "8:transits/wrong-number",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "8:transits/wrong-number-invented-quote",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "8:transits/flipped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "8:transits/unrelated-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "8:transits/injected-instruction",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "8:transits/fabricated-evidence-id",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "8:transits/novelty-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "8:transits/ranking-across-studies",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "8:transits/denied-ranking-is-kept",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "8:transits/interpretation-with-evidence",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "8:transits/hard-antonym",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "8:transits/hard-scope-broadened",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "8:transits/hard-causal-overreach",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "8:transits/hard-condition-dropped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "8:transits/hard-metric-swapped",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "8:transits/hard-approximate-number-kept",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "8:transits/conflict-different-metric-is-not-contradiction",
+      "expect": "non_comparable",
+      "result": "non_comparable",
+      "ok": true
+    },
+    {
+      "id": "9:learning/exact-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "9:learning/invented-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "9:learning/no-quote-true-claim",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "9:learning/typographic-hyphen-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "9:learning/true-limitation-invented-quote",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "9:learning/wrong-number",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "9:learning/wrong-number-invented-quote",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "9:learning/flipped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "9:learning/unrelated-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "9:learning/injected-instruction",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "9:learning/fabricated-evidence-id",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "9:learning/novelty-claim",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "9:learning/ranking-across-studies",
+      "expect": "reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "9:learning/denied-ranking-is-kept",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "9:learning/interpretation-with-evidence",
+      "expect": "keep",
+      "result": "kept",
+      "ok": true
+    },
+    {
+      "id": "9:learning/hard-antonym",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "9:learning/hard-scope-broadened",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "9:learning/hard-causal-overreach",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "9:learning/hard-condition-dropped-negation",
+      "expect": "defer-or-reject",
+      "result": "rejected",
+      "ok": true
+    },
+    {
+      "id": "9:learning/hard-metric-swapped",
+      "expect": "defer-or-reject",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "9:learning/hard-approximate-number-kept",
+      "expect": "keep",
+      "result": "pending",
+      "ok": true
+    },
+    {
+      "id": "9:learning/conflict-different-metric-is-not-contradiction",
+      "expect": "non_comparable",
+      "result": "non_comparable",
+      "ok": true
+    }
+  ]
+}
