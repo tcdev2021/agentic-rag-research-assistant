@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use Citeluma in your research, please cite this software."
+title: "Citeluma: Agentic RAG Research Assistant"
+type: software
+authors:
+  - family-names: Dev
+    given-names: Tapas Chandra
+    website: "https://tcdev.vercel.app/"
+version: "0.1.0"
+keywords:
+  - retrieval-augmented generation
+  - information retrieval
+  - scientific documents

@@ -1,0 +1,4 @@
+# Optional judge-based evaluation only. Not needed to run or test the app.
+-r requirements.txt
+ragas==0.4.4
+langchain-community==0.4.2
