@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 90" width="800" height="90">
+  <style>
+    .strand { fill: none; stroke-width: 1.6; stroke-linecap: round; stroke-dasharray: 90 26;
+      opacity: .75; animation: flow 9s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -232; } }
+    @media (prefers-reduced-motion: reduce) { .strand { animation: none; } }
+  </style>
+  <rect width="800" height="90" rx="12" fill="#0F1B35"/>
+  <path class="strand" stroke="#2563EB" style="animation-delay:-0.0s"
+    d="M0 30 C 150 -4, 260 68, 420 30 S 620 0, 720 36"/>
+  <path class="strand" stroke="#6366F1" style="animation-delay:-2.3s"
+    d="M0 45 C 150 11, 260 83, 420 45 S 620 15, 720 51"/>
+  <path class="strand" stroke="#93c5fd" style="animation-delay:-4.6s"
+    d="M0 60 C 150 26, 260 98, 420 60 S 620 30, 720 66"/>
+  <path fill="none" stroke="#fff" stroke-width="2.5" d="M742 28h-10v34h10M766 28h10v34h-10"/>
+  <circle cx="754" cy="45" r="4" fill="#fff"/>
+</svg>
