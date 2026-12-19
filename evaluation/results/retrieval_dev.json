@@ -1,0 +1,61 @@
+{
+  "kind": "research",
+  "title": "Retrieval only, dev questions",
+  "run_date": "2026-12-17 dev",
+  "config": {
+    "split": "dev",
+    "papers": [
+      "00026.pdf",
+      "00097.pdf",
+      "00861.pdf",
+      "01237.pdf"
+    ],
+    "questions": 15,
+    "unanswerable_not_scored": 1,
+    "retrieval": "BM25 keyword only; no embedding model",
+    "seed": "deterministic",
+    "model": "none",
+    "python": "3.12.3",
+    "bm25s": "0.3.17",
+    "pdfplumber": "0.11.11",
+    "local_questions_flagged_external": 0
+  },
+  "systems": {
+    "standard_bm25": {
+      "metrics": {
+        "recall_at_5": 1.0,
+        "precision_at_5": 0.2143,
+        "mrr": 0.9643,
+        "all_facts": 1.0,
+        "all_facts_multipart": 1.0,
+        "questions": 14,
+        "multipart_questions": 3,
+        "latency_p50_s": 0.002,
+        "latency_p95_s": 0.106,
+        "model_calls": 0
+      },
+      "failures": []
+    },
+    "planned_bm25": {
+      "metrics": {
+        "recall_at_5": 1.0,
+        "precision_at_5": 0.2143,
+        "mrr": 0.9643,
+        "all_facts": 1.0,
+        "all_facts_multipart": 1.0,
+        "questions": 14,
+        "multipart_questions": 3,
+        "latency_p50_s": 0.017,
+        "latency_p95_s": 0.035,
+        "model_calls": 0
+      },
+      "failures": []
+    }
+  },
+  "limitations": [
+    "Measures passage retrieval only. Answer correctness, citation support, abstention and model tool choice were not measured.",
+    "Dense, hybrid and MiniLM systems were not run: model weights were unavailable.",
+    "Short software papers from one journal; not representative of clinical or table-heavy research.",
+    "Questions and reference passages were written by the AI developer from the extracted text and have not been checked by a person."
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "kind": "research",
+  "title": "Retrieval only, heldout questions",
+  "run_date": "2026-12-17 heldout",
+  "config": {
+    "split": "heldout",
+    "papers": [
+      "01277.pdf",
+      "01686.pdf",
+      "01891.pdf",
+      "02174.pdf",
+      "02879.pdf",
+      "03021.pdf",
+      "03067.pdf",
+      "03237.pdf",
+      "03419.pdf"
+    ],
+    "questions": 45,
+    "unanswerable_not_scored": 3,
+    "retrieval": "BM25 keyword only; no embedding model",
+    "seed": "deterministic",
+    "model": "none",
+    "python": "3.12.3",
+    "bm25s": "0.3.17",
+    "pdfplumber": "0.11.11",
+    "local_questions_flagged_external": 0
+  },
+  "systems": {
+    "standard_bm25": {
+      "metrics": {
+        "recall_at_5": 0.9405,
+        "precision_at_5": 0.219,
+        "mrr": 0.8659,
+        "all_facts": 0.9286,
+        "all_facts_multipart": 0.8571,
+        "questions": 42,
+        "multipart_questions": 7,
+        "latency_p50_s": 0.005,
+        "latency_p95_s": 0.005,
+        "model_calls": 0
+      },
+      "failures": [
+        {
+          "id": "held15",
+          "question": "What kind of data structures does the hypothesis-networkx extension generate?",
+          "recall_at_5": 0.0
+        },
+        {
+          "id": "held23",
+          "question": "What was Bempp-cl originally called?",
+          "recall_at_5": 0.0
+        },
+        {
+          "id": "held42",
+          "question": "What two parts make up the implementation of a primitive in mpi4jax?",
+          "recall_at_5": 0.5
+        }
+      ]
+    },
+    "planned_bm25": {
+      "metrics": {
+        "recall_at_5": 0.9405,
+        "precision_at_5": 0.219,
+        "mrr": 0.8619,
+        "all_facts": 0.9286,
+        "all_facts_multipart": 0.8571,
+        "questions": 42,
+        "multipart_questions": 7,
+        "latency_p50_s": 0.019,
+        "latency_p95_s": 0.062,
+        "model_calls": 0
+      },
+      "failures": [
+        {
+          "id": "held15",
+          "question": "What kind of data structures does the hypothesis-networkx extension generate?",
+          "recall_at_5": 0.0
+        },
+        {
+          "id": "held23",
+          "question": "What was Bempp-cl originally called?",
+          "recall_at_5": 0.0
+        },
+        {
+          "id": "held42",
+          "question": "What two parts make up the implementation of a primitive in mpi4jax?",
+          "recall_at_5": 0.5
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Measures passage retrieval only. Answer correctness, citation support, abstention and model tool choice were not measured.",
+    "Dense, hybrid and MiniLM systems were not run: model weights were unavailable.",
+    "Short software papers from one journal; not representative of clinical or table-heavy research.",
+    "Questions and reference passages were written by the AI developer from the extracted text and have not been checked by a person."
+  ]
+}

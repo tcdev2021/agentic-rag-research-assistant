@@ -1,0 +1,157 @@
+{
+  "kind": "research",
+  "title": "Hybrid retrieval on the held-out split",
+  "run_date": "2026-12-17",
+  "config": {
+    "models": {
+      "BAAI/bge-small-en-v1.5": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "sentence-transformers/all-MiniLM-L6-v2": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+    },
+    "split": "heldout",
+    "retrieval": "BM25 + normalized FAISS vectors, reciprocal rank fusion",
+    "llm": null,
+    "questions": 45,
+    "unanswerable_not_scored": 3
+  },
+  "systems": {
+    "bge-small-en-v1.5 standard": {
+      "metrics": {
+        "recall_at_5": 0.9405,
+        "precision_at_5": 0.2095,
+        "mrr": 0.8183,
+        "all_facts": 0.9286,
+        "all_facts_multipart": 0.7143,
+        "questions": 42,
+        "multipart_questions": 7,
+        "latency_p50_s": 0.024,
+        "latency_p95_s": 0.042,
+        "model_calls": 0
+      },
+      "failures": [
+        {
+          "id": "held23",
+          "question": "What was Bempp-cl originally called?",
+          "recall_at_5": 0.0
+        },
+        {
+          "id": "held31",
+          "question": "What kind of Fourier transform spectrometer does Virgo implement, and what does it reduce?",
+          "recall_at_5": 0.0
+        },
+        {
+          "id": "held42",
+          "question": "What two parts make up the implementation of a primitive in mpi4jax?",
+          "recall_at_5": 0.5
+        }
+      ]
+    },
+    "bge-small-en-v1.5 planned": {
+      "metrics": {
+        "recall_at_5": 0.9405,
+        "precision_at_5": 0.2095,
+        "mrr": 0.7905,
+        "all_facts": 0.9286,
+        "all_facts_multipart": 0.7143,
+        "questions": 42,
+        "multipart_questions": 7,
+        "latency_p50_s": 0.04,
+        "latency_p95_s": 0.224,
+        "model_calls": 0
+      },
+      "failures": [
+        {
+          "id": "held23",
+          "question": "What was Bempp-cl originally called?",
+          "recall_at_5": 0.0
+        },
+        {
+          "id": "held31",
+          "question": "What kind of Fourier transform spectrometer does Virgo implement, and what does it reduce?",
+          "recall_at_5": 0.0
+        },
+        {
+          "id": "held42",
+          "question": "What two parts make up the implementation of a primitive in mpi4jax?",
+          "recall_at_5": 0.5
+        }
+      ]
+    },
+    "all-MiniLM-L6-v2 standard": {
+      "metrics": {
+        "recall_at_5": 0.9167,
+        "precision_at_5": 0.2286,
+        "mrr": 0.8063,
+        "all_facts": 0.9048,
+        "all_facts_multipart": 0.7143,
+        "questions": 42,
+        "multipart_questions": 7,
+        "latency_p50_s": 0.017,
+        "latency_p95_s": 0.02,
+        "model_calls": 0
+      },
+      "failures": [
+        {
+          "id": "held11",
+          "question": "Which package does the tidyverse provide for visualisation, and on what is it based?",
+          "recall_at_5": 0.0
+        },
+        {
+          "id": "held22",
+          "question": "Which problem types can Bempp-cl assemble integral kernels for?",
+          "recall_at_5": 0.0
+        },
+        {
+          "id": "held23",
+          "question": "What was Bempp-cl originally called?",
+          "recall_at_5": 0.0
+        },
+        {
+          "id": "held42",
+          "question": "What two parts make up the implementation of a primitive in mpi4jax?",
+          "recall_at_5": 0.5
+        }
+      ]
+    },
+    "all-MiniLM-L6-v2 planned": {
+      "metrics": {
+        "recall_at_5": 0.9167,
+        "precision_at_5": 0.2238,
+        "mrr": 0.8063,
+        "all_facts": 0.9048,
+        "all_facts_multipart": 0.7143,
+        "questions": 42,
+        "multipart_questions": 7,
+        "latency_p50_s": 0.032,
+        "latency_p95_s": 0.164,
+        "model_calls": 0
+      },
+      "failures": [
+        {
+          "id": "held11",
+          "question": "Which package does the tidyverse provide for visualisation, and on what is it based?",
+          "recall_at_5": 0.0
+        },
+        {
+          "id": "held22",
+          "question": "Which problem types can Bempp-cl assemble integral kernels for?",
+          "recall_at_5": 0.0
+        },
+        {
+          "id": "held23",
+          "question": "What was Bempp-cl originally called?",
+          "recall_at_5": 0.0
+        },
+        {
+          "id": "held42",
+          "question": "What two parts make up the implementation of a primitive in mpi4jax?",
+          "recall_at_5": 0.5
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "AI-authored reference passages, no independent human labeling.",
+    "Development has already used this split. No generation or clinical validation.",
+    "Tokenizer-dependent chunking may differ between models."
+  ]
+}
