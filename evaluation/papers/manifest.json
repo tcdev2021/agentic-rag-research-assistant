@@ -1,0 +1,132 @@
+[
+  {
+    "file": "00026.pdf",
+    "title": "Armadillo: a template-based C++ library for linear algebra",
+    "split": "dev",
+    "doi": "10.21105/joss.00026",
+    "licence": "CC BY 4.0",
+    "pages": 2,
+    "sha256": "65b89bf6f1eb5e59e4f09643a2debea258cbff72592c24250bd5a7360640e9fb",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.00026/10.21105.joss.00026.pdf"
+  },
+  {
+    "file": "00097.pdf",
+    "title": "SALib: An open-source Python library for Sensitivity Analysis",
+    "split": "dev",
+    "doi": "10.21105/joss.00097",
+    "licence": "CC BY 4.0",
+    "pages": 2,
+    "sha256": "702455103000c4988ffa5b80079a40011a5edaaee90785df8ee598ace2741d2a",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.00097/10.21105.joss.00097.pdf"
+  },
+  {
+    "file": "00861.pdf",
+    "title": "UMAP: Uniform Manifold Approximation and Projection",
+    "split": "dev",
+    "doi": "10.21105/joss.00861",
+    "licence": "CC BY 4.0",
+    "pages": 2,
+    "sha256": "f6119914907035ade40bc369f5bcb5ae33da64689f1bd35ff032c86d844143d2",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.00861/10.21105.joss.00861.pdf"
+  },
+  {
+    "file": "01237.pdf",
+    "title": "PyWavelets: A Python package for wavelet analysis",
+    "split": "dev",
+    "doi": "10.21105/joss.01237",
+    "licence": "CC BY 4.0",
+    "pages": 2,
+    "sha256": "d0be0dfc6d5dad94a4b991dab9d8304a111de9eabffc4a63ac88e0f5ac7742f2",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.01237/10.21105.joss.01237.pdf"
+  },
+  {
+    "file": "01277.pdf",
+    "title": "tqdm: A Fast, Extensible Progress Meter for Python and CLI",
+    "split": "heldout",
+    "doi": "10.21105/joss.01277",
+    "licence": "CC BY 4.0",
+    "pages": 5,
+    "sha256": "9e5427bdc4d712bb7f7f10aa81cf1a84320f84fff867b5f2e736ac8794851b10",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.01277/10.21105.joss.01277.pdf"
+  },
+  {
+    "file": "01686.pdf",
+    "title": "Welcome to the Tidyverse",
+    "split": "heldout",
+    "doi": "10.21105/joss.01686",
+    "licence": "CC BY 4.0",
+    "pages": 6,
+    "sha256": "5fa96c8d0902a9bb9cc6c2106918b9db52864015114b6aa385da17476e1f3364",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.01686/10.21105.joss.01686.pdf"
+  },
+  {
+    "file": "01891.pdf",
+    "title": "Hypothesis: A new approach to property-based testing",
+    "split": "heldout",
+    "doi": "10.21105/joss.01891",
+    "licence": "CC BY 4.0",
+    "pages": 3,
+    "sha256": "35a91bf389cd3b1b4700467d01da1b05378805467abf7660100882f7ba614998",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.01891/10.21105.joss.01891.pdf"
+  },
+  {
+    "file": "02174.pdf",
+    "title": "Surprise: A Python library for recommender systems",
+    "split": "heldout",
+    "doi": "10.21105/joss.02174",
+    "licence": "CC BY 4.0",
+    "pages": 3,
+    "sha256": "4dcb94b991e2b0ade2fc3694ffbdfd689e7ab869841d728f7e80efb6ded0251e",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.02174/10.21105.joss.02174.pdf"
+  },
+  {
+    "file": "02879.pdf",
+    "title": "Bempp-cl: A fast Python based just-in-time compiling boundary element library.",
+    "split": "heldout",
+    "doi": "10.21105/joss.02879",
+    "licence": "CC BY 4.0",
+    "pages": 5,
+    "sha256": "3b19b4186644a920b349e1fbc7d8b67a82f643f50293d29651821d851738213f",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.02879/10.21105.joss.02879.pdf"
+  },
+  {
+    "file": "03021.pdf",
+    "title": "seaborn: statistical data visualization",
+    "split": "heldout",
+    "doi": "10.21105/joss.03021",
+    "licence": "CC BY 4.0",
+    "pages": 4,
+    "sha256": "163e1f3a1c502b0cc9005144811a69e03104cf009b75b028cba6dd6b725fef0e",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.03021/10.21105.joss.03021.pdf"
+  },
+  {
+    "file": "03067.pdf",
+    "title": "Virgo: A Versatile Spectrometer for Radio Astronomy",
+    "split": "heldout",
+    "doi": "10.21105/joss.03067",
+    "licence": "CC BY 4.0",
+    "pages": 6,
+    "sha256": "1c4a316351b3f2ace57c15702cc44cbdbea05090b0980b760427a50f6bd1372b",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.03067/10.21105.joss.03067.pdf"
+  },
+  {
+    "file": "03237.pdf",
+    "title": "ngsxfem: Add-on to NGSolve for geometrically unfitted finite element discretizations",
+    "split": "heldout",
+    "doi": "10.21105/joss.03237",
+    "licence": "CC BY 4.0",
+    "pages": 3,
+    "sha256": "8077a457581378816fed95ef902d66c0a9ab48bec0754ed3ac8e64057b658b60",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.03237/10.21105.joss.03237.pdf"
+  },
+  {
+    "file": "03419.pdf",
+    "title": "mpi4jax: Zero-copy MPI communication of JAX arrays",
+    "split": "heldout",
+    "doi": "10.21105/joss.03419",
+    "licence": "CC BY 4.0",
+    "pages": 7,
+    "sha256": "2a87e16fc5359bb131b4a66f7b418b20ebb72b3628cb27b0abf61b0078855f24",
+    "url": "https://raw.githubusercontent.com/openjournals/joss-papers/master/joss.03419/10.21105.joss.03419.pdf"
+  }
+]
