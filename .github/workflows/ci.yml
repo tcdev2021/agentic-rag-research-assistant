@@ -8,8 +8,8 @@ jobs:
     env:
       HF_HUB_OFFLINE: "1"  # tests must not depend on a model download
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
