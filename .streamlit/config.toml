@@ -1,0 +1,47 @@
+[server]
+enableStaticServing = true
+maxUploadSize = 10
+enableXsrfProtection = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#2563EB"
+backgroundColor = "#F8FAFC"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F1B35"
+linkColor = "#2563EB"
+violetColor = "#6366F1"
+borderColor = "#E2E8F0"
+showWidgetBorder = true
+baseRadius = "0.5rem"
+font = "Inter, -apple-system, 'Segoe UI', sans-serif"
+
+[theme.sidebar]
+backgroundColor = "#0F1B35"
+secondaryBackgroundColor = "#1B2A4D"
+textColor = "#E2E8F0"
+borderColor = "#2A3A63"
+linkColor = "#93C5FD"
+primaryColor = "#6366F1"
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/inter-latin-400-normal.woff2"
+weight = 400
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/inter-latin-600-normal.woff2"
+weight = 600
+
+[[theme.fontFaces]]
+family = "Inter"
+url = "app/static/inter-latin-700-normal.woff2"
+weight = 700
